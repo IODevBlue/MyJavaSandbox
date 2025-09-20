@@ -34,9 +34,7 @@ out/
 *.gz
 *.7z
 *.pdf
-*.md
 *.html
-*.txt
 *.dat
 *.bak
 *.orig

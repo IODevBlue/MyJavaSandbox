@@ -1,0 +1,48 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+build-classpath.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Logs and other files
+*.log
+*.class
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.rar
+*.gz
+*.7z
+*.pdf
+*.md
+*.html
+*.txt
+*.dat
+*.bak
+*.orig
+*.swp
+*~
+.#*
+
+.DS_Store
+
